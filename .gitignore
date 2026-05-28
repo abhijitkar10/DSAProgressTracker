@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+*.app/
+*.icns
+icon.iconset
+icon.png

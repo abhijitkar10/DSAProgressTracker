@@ -1,0 +1,236 @@
+Sorting & Arrays I
+Merge Sorting
+Quick Sorting
+Longest Consecutive Sequence in an Array
+Print the matrix in spiral manner
+Kadane's Algorithm
+
+Arrays II
+Pascal's Triangle III
+Rotate matrix by 90 degrees
+Two Sum
+3 Sum
+4 Sum
+
+Array III
+Majority Element-I
+Majority Element-II
+Find the repeating and missing number
+Count Inversions
+Reverse Pairs
+
+Arrays IV & Hashing
+Maximum Product Subarray in an Array
+Merge two sorted arrays without extra space
+Longest subarray with sum K
+Count subarrays with given sum
+Count subarrays with given xor K
+
+Binary Search I
+Lower Bound
+Upper Bound
+Search in rotated sorted array-II
+Find minimum in Rotated Sorted Array
+Find the smallest divisor
+
+Binary Search II
+Koko eating bananas
+Minimum days to make M bouquets
+Aggressive Cows
+Book Allocation Problem
+Median of 2 sorted arrays
+
+Binary Search III
+Find row with maximum 1's
+Search in a 2D matrix
+Search in 2D matrix - II
+Find peak element
+Matrix Median
+
+Recursion I
+Power Set
+Check if there exists a subsequence with sum K
+Combination Sum
+Combination Sum II
+Combination Sum III
+
+Recursion II
+Palindrome partitioning
+N Queen
+Rat in a Maze
+M Coloring Problem
+Sudoku Solver
+
+Greedy Algorithms
+N meetings in one room
+Non-overlapping Intervals
+Minimum number of platforms required for a railway
+Valid Paranthesis Checker
+Candy
+
+Sliding Window I
+Longest Substring Without Repeating Characters
+Max Consecutive Ones III
+Longest Substring With At Most K Distinct Characters
+Longest Repeating Character Replacement
+Fruit Into Baskets
+
+Sliding Window II
+Maximum Points You Can Obtain from Cards
+Minimum Window Substring
+Number of Substrings Containing All Three Characters
+Binary Subarrays With Sum
+Count number of Nice subarrays
+
+Stack and Queue II
+Implement Min Stack
+Sliding Window Maximum
+Trapping Rainwater
+Largest rectangle in a histogram
+LRU Cache
+
+Heaps
+Heap Sort
+K-th Largest element in an array
+Kth largest element in a stream of running integers
+
+Binary Tree I
+Preorder Traversal
+Inorder Traversal
+Postorder Traversal
+Level Order Traversal
+Maximum Depth in BT
+
+Binary Tree II
+Diameter of Binary Tree
+Maximum path sum
+Check for symmetrical BTs
+Boundary Traversal
+Vertical Order Traversal
+
+Binary Tree III
+Top View of BT
+Right/Left View of BT
+Print root to leaf path in BT
+LCA in BT
+Maximum Width of BT
+
+Binary Tree IV
+Minimum time taken to burn the BT from a given Node
+Count total nodes in a complete BT
+Construct a BT from Preorder and Inorder
+Construct a BT from Postorder and Inorder
+Serialize and De-serialize BT
+
+Binary Tree V and BST I
+Morris Inorder Traversal
+Morris Preorder Traversal
+LCA in BST
+Kth Smallest and Largest element in BST
+Construct a BST from a preorder traversal
+
+Binary Search Tree II
+BST iterator
+Inorder successor and predecessor in BST
+Two sum in BST
+Correct BST with two nodes swapped
+Largest BST in Binary Tree
+
+Graph I
+Traversal Techniques
+Number of islands
+Flood fill algorithm
+Rotten Oranges
+Surrounded Regions
+
+Graph II
+Number of distinct islands
+Bipartite graph
+Topological sort or Kahn's algorithm
+Detect a cycle in a directed graph
+Find eventual safe states
+
+Graph III
+Course Schedule I
+Course Schedule II
+Alien Dictionary
+Shortest path in DAG
+Shortest path in undirected graph with unit weights
+
+Graph IV
+Word ladder I
+Word ladder II
+Dijkstra's algorithm
+Path with minimum effort
+Cheapest flight within K stops
+
+Graph V
+Number of ways to arrive at destination
+Bellman ford algorithm
+Floyd warshall algorithm
+Find the city with the smallest number of neighbors
+Disjoint Set
+
+Graph VI
+Find the MST weight
+Number of operations to make network connected
+Number of islands II
+Making a large island
+Kosaraju's algorithm
+
+Graph VII and Maths
+Bridges in graph
+Articulation point in graph
+Print all primes till N
+Prime factorisation of a Number
+Count primes in range L to R
+
+Dynamic Programming I
+Climbing stairs
+Frog jump with K distances
+Maximum sum of non adjacent elements
+House robber
+Ninja's training
+
+Dynamic Programming II
+Grid unique paths
+Unique paths II
+Minimum Falling Path Sum
+Triangle
+Cherry pickup II
+
+Dynamic Programming III
+Best time to buy and sell stock
+Best time to buy and sell stock II
+Best time to buy and sell stock III
+Best time to buy and sell stock IV
+Best time to buy and sell stock with transaction fees
+
+Dynamic Programming IV
+Partition a set into two subsets with minimum absolute sum difference
+Count subsets with sum K
+Count partitions with given difference
+0 and 1 Knapsack
+Target sum
+
+Dynamic Programming V
+Coin change II
+Unbounded knapsack
+Rod cutting problem
+Minimum coins
+Longest common subsequence
+
+Dynamic Programming VI
+Longest common substring
+Minimum insertions or deletions to convert string A to B
+Shortest common supersequence
+Distinct subsequences
+Edit distance
+
+Dynamic Programming VII
+Wildcard matching
+Longest Increasing Subsequence
+Longest String Chain
+Longest Bitonic Subsequence
+Number of Longest Increasing Subsequences
+Print Longest Increasing Subsequence
